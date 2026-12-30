@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="KreditMotor.Api/KreditMotor.Api.csproj" />
+  <Project Path="KreditMotor.Tests/KreditMotor.Tests.csproj" />
+</Solution>
